@@ -1,10 +1,10 @@
 <script setup lang="ts">
-import TheWelcome from "@/components/TheWelcome.vue";
+import MainBoard from "@/components/MainBoard.vue";
 </script>
 
 <template>
   <main>
-    <TheWelcome />
+    <MainBoard />
   </main>
 </template>
 
