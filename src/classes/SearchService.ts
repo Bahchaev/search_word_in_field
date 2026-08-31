@@ -2,7 +2,7 @@ import {MatrixLetter} from "@/classes/MatrixLetter";
 import {SearchResult} from "@/classes/SearchResult.ts";
 
 export default class SearchService {
-  allMatrixLetters: MatrixLetter[]
+  allMatrixLetters: MatrixLetter[] = []
   colors: string[] = [
     '#CD5C5C',
     '#FFA07A',
@@ -29,7 +29,11 @@ export default class SearchService {
   ]
 
   constructor(letters: MatrixLetter[]) {
-    this.allMatrixLetters = letters
+    this.updateMatrix(letters)
+  }
+
+  updateMatrix(matrix: MatrixLetter[]) {
+    this.allMatrixLetters = matrix
   }
 
 
